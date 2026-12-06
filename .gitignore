@@ -1,0 +1,7 @@
+/build/
+/dist/
+*.class
+*.jar
+*.log
+/.nb-gradle/
+/nbproject/private/
